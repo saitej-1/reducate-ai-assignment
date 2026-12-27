@@ -62,6 +62,7 @@ class Tests(unittest.TestCase):
 
         class Echo(http.server.BaseHTTPRequestHandler):
             def do_POST(self):
+                self.rfile.read(int(self.headers["Content-Length"]))  # unread data makes the reply fail at random
                 self.send_response(200); self.end_headers(); self.wfile.write(b'{"ok": true}')
             log_message = lambda *_: None
         srv = http.server.HTTPServer(("127.0.0.1", 0), Echo)
