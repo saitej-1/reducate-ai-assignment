@@ -1,0 +1,38 @@
+{
+ "reviewer": "Claude (AI assistant) read all 75 answers against the PDF on 27 Dec 2026. Sai Tej has not yet checked them.",
+ "made_up": {
+  "keyword": [
+   3,
+   13,
+   15,
+   19,
+   20,
+   25
+  ],
+  "hybrid": [
+   13,
+   14,
+   15,
+   19,
+   20,
+   25
+  ],
+  "tables": [
+   14,
+   15,
+   19,
+   25
+  ]
+ },
+ "notes": {
+  "3": "Before: copied the placeholder code XXNNN from another course. After: correct.",
+  "11": "Before: right verdict but no reason, and the question asks why. After: complete.",
+  "13": "Before and after: both wrong, the page with the totals was never found. Final: correct, because code now works out the highest semester.",
+  "14": "Got worse twice. Before said 36 (correct), after 35, final 145. The right page was in front of it. Small models are unreliable at arithmetic.",
+  "15": "All three wrong. Module 2 (51 hours) is on the page it read, but it picked Module 8 (49 hours).",
+  "16": "Before: left out Sports and Yoga. After: complete. Final: left it out again, because it read page 15's shorter list.",
+  "19": "All three wrong. Page 19 says 7 credits and page 125 says 7.5. It had both and called them consistent.",
+  "20": "Before and after: listed courses from other semesters. Final: correct, using the rewritten Semester V table.",
+  "25": "All three wrong and the most serious. No attendance percentage exists. It reused the 40% pass mark."
+ }
+}

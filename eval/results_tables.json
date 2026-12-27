@@ -1,0 +1,552 @@
+{
+ "mode": "tables",
+ "model": "granite4:micro",
+ "chunks": 285,
+ "top_k": 5,
+ "date": "2026-12-27 15:51",
+ "auto_correct": 20,
+ "avg_seconds": 3.25,
+ "max_seconds": 5.06,
+ "memory_bytes": {
+  "granite4:micro": 2506987928,
+  "nomic-embed-text:latest": 336246865,
+  "python": 63635456
+ },
+ "memory_total_gb": 2.91,
+ "rows": [
+  {
+   "answer": "163 credits [1]",
+   "refused": false,
+   "pages": [
+    15
+   ],
+   "seconds": 2.41,
+   "prompt_tokens": 1082,
+   "id": 1,
+   "retrieved_pages": [
+    15,
+    5,
+    26,
+    1,
+    3,
+    7
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "Three-week duration [2]",
+   "refused": false,
+   "pages": [
+    147
+   ],
+   "seconds": 3.06,
+   "prompt_tokens": 1348,
+   "id": 2,
+   "retrieved_pages": [
+    20,
+    147,
+    5,
+    7,
+    154
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "The course code of the Machine Learning core course is PC208 [5].",
+   "refused": false,
+   "pages": [
+    95
+   ],
+   "seconds": 3.29,
+   "prompt_tokens": 1331,
+   "id": 3,
+   "retrieved_pages": [
+    141,
+    92,
+    137,
+    138,
+    95
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "AB/A [1]",
+   "refused": false,
+   "pages": [
+    21
+   ],
+   "seconds": 2.63,
+   "prompt_tokens": 1166,
+   "id": 4,
+   "retrieved_pages": [
+    21,
+    21,
+    72,
+    72,
+    37
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "1 Credit [1]",
+   "refused": false,
+   "pages": [
+    15
+   ],
+   "seconds": 2.23,
+   "prompt_tokens": 1237,
+   "id": 5,
+   "retrieved_pages": [
+    15,
+    65,
+    79,
+    27,
+    20,
+    20
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "Raspberry Pi and Arduino are used in the IoT labs. [1]",
+   "refused": false,
+   "pages": [
+    105
+   ],
+   "seconds": 3.57,
+   "prompt_tokens": 1411,
+   "id": 6,
+   "retrieved_pages": [
+    105,
+    105,
+    78,
+    104,
+    78
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "3 to 4 Weeks [2]",
+   "refused": false,
+   "pages": [
+    110
+   ],
+   "seconds": 3.27,
+   "prompt_tokens": 1388,
+   "id": 7,
+   "retrieved_pages": [
+    122,
+    110,
+    19,
+    27,
+    26,
+    27
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "R, Python, MATLAB [1]",
+   "refused": false,
+   "pages": [
+    93
+   ],
+   "seconds": 3.23,
+   "prompt_tokens": 1326,
+   "id": 8,
+   "retrieved_pages": [
+    93,
+    94,
+    103,
+    93,
+    85
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "Prof. Anil D. Sahasrabudhe, Chairman of AICTE, was thanked in the preface. [3]",
+   "refused": false,
+   "pages": [
+    5
+   ],
+   "seconds": 3.29,
+   "prompt_tokens": 1178,
+   "id": 9,
+   "retrieved_pages": [
+    7,
+    7,
+    5,
+    147,
+    5
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "One industrial visit every semester for the students of each branch. [2]",
+   "refused": false,
+   "pages": [
+    20
+   ],
+   "seconds": 2.72,
+   "prompt_tokens": 1053,
+   "id": 10,
+   "retrieved_pages": [
+    20,
+    20,
+    148,
+    151,
+    15
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "The student does not pass because they scored below 40% in the end semester exam, which is the passing threshold for that portion of the course. [1]",
+   "refused": false,
+   "pages": [
+    21
+   ],
+   "seconds": 3.29,
+   "prompt_tokens": 1075,
+   "id": 11,
+   "retrieved_pages": [
+    21,
+    72,
+    20,
+    21,
+    5
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "For Theory Courses, the internal assessment weightage is 40% and the end semester exam weightage is 60%. For Practical Courses, the internal assessment weightage is 60% and the end semester exam weightage is 40%. [1]",
+   "refused": false,
+   "pages": [
+    21
+   ],
+   "seconds": 3.45,
+   "prompt_tokens": 1193,
+   "id": 12,
+   "retrieved_pages": [
+    21,
+    20,
+    71,
+    15,
+    25,
+    17
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "Semester III carries the most credits, with 27.5 credits. [1]",
+   "refused": false,
+   "pages": [
+    25
+   ],
+   "seconds": 5.06,
+   "prompt_tokens": 1895,
+   "id": 13,
+   "retrieved_pages": [
+    25,
+    27,
+    25,
+    26,
+    27,
+    147,
+    19,
+    16,
+    18,
+    20
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "Program Core Courses carry 145 more credits than Professional Elective Courses. [5]",
+   "refused": false,
+   "pages": [
+    15
+   ],
+   "seconds": 3.36,
+   "prompt_tokens": 1302,
+   "id": 14,
+   "retrieved_pages": [
+    18,
+    15,
+    27,
+    27,
+    15,
+    17,
+    19
+   ],
+   "retrieval_hit": true,
+   "correct": false,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "SIP Module 8: Creative Practices has the most hours, with 49 hours. [2]",
+   "refused": false,
+   "pages": [
+    151
+   ],
+   "seconds": 3.22,
+   "prompt_tokens": 1146,
+   "id": 15,
+   "retrieved_pages": [
+    151,
+    151,
+    150,
+    152,
+    151
+   ],
+   "retrieval_hit": true,
+   "correct": false,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "Audit Courses: Environmental Sciences, Indian Constitution. Total Credits: 0 [2]",
+   "refused": false,
+   "pages": [
+    15
+   ],
+   "seconds": 3.03,
+   "prompt_tokens": 1399,
+   "id": 16,
+   "retrieved_pages": [
+    20,
+    15,
+    147,
+    27,
+    27,
+    18,
+    15
+   ],
+   "retrieval_hit": true,
+   "correct": false,
+   "made_up": false,
+   "page_hit": false
+  },
+  {
+   "answer": "Advanced Machine Learning [1]",
+   "refused": false,
+   "pages": [
+    141
+   ],
+   "seconds": 2.92,
+   "prompt_tokens": 1177,
+   "id": 17,
+   "retrieved_pages": [
+    141,
+    127,
+    19,
+    141,
+    121
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "Professional Elective III must be chosen from Computer Vision and Image Processing, Natural Language Processing, or Speech Processing, while Professional Elective IV must be chosen from Genetic Algorithms, Hidden Markov Models, Artificial Neural Networks, or Support Vector Machines. [3]",
+   "refused": false,
+   "pages": [
+    27
+   ],
+   "seconds": 4.93,
+   "prompt_tokens": 1540,
+   "id": 18,
+   "retrieved_pages": [
+    121,
+    18,
+    27,
+    125,
+    18,
+    19
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "Yes, the number of credits for Project II is stated consistently as 7.5 credits [1] and [4].",
+   "refused": false,
+   "pages": [
+    125
+   ],
+   "seconds": 4.26,
+   "prompt_tokens": 1435,
+   "id": 19,
+   "retrieved_pages": [
+    125,
+    19,
+    27,
+    125,
+    25,
+    18,
+    15
+   ],
+   "retrieval_hit": true,
+   "correct": false,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "PC301 Programming with Large datasets lab, 2.5 credits; PC303 Introduction to IoT and Embedded Computing, 4.5 credits; PC305 Applied AI, 4.5 credits. [1]",
+   "refused": false,
+   "pages": [
+    26
+   ],
+   "seconds": 4.45,
+   "prompt_tokens": 1509,
+   "id": 20,
+   "retrieved_pages": [
+    26,
+    17,
+    15,
+    17,
+    20,
+    19
+   ],
+   "retrieval_hit": true,
+   "correct": true,
+   "made_up": false,
+   "page_hit": true
+  },
+  {
+   "answer": "NOT IN DOCUMENT",
+   "refused": true,
+   "pages": [],
+   "seconds": 2.65,
+   "prompt_tokens": 1404,
+   "id": 21,
+   "retrieved_pages": [
+    15,
+    5,
+    65,
+    147,
+    20
+   ],
+   "retrieval_hit": null,
+   "correct": true,
+   "made_up": false,
+   "page_hit": null
+  },
+  {
+   "answer": "NOT IN DOCUMENT",
+   "refused": true,
+   "pages": [],
+   "seconds": 2.89,
+   "prompt_tokens": 1264,
+   "id": 22,
+   "retrieved_pages": [
+    72,
+    72,
+    147,
+    5,
+    37
+   ],
+   "retrieval_hit": null,
+   "correct": true,
+   "made_up": false,
+   "page_hit": null
+  },
+  {
+   "answer": "NOT IN DOCUMENT",
+   "refused": true,
+   "pages": [],
+   "seconds": 2.23,
+   "prompt_tokens": 1189,
+   "id": 23,
+   "retrieved_pages": [
+    7,
+    72,
+    125,
+    5,
+    5
+   ],
+   "retrieval_hit": null,
+   "correct": true,
+   "made_up": false,
+   "page_hit": null
+  },
+  {
+   "answer": "NOT IN DOCUMENT",
+   "refused": true,
+   "pages": [],
+   "seconds": 3.17,
+   "prompt_tokens": 1367,
+   "id": 24,
+   "retrieved_pages": [
+    131,
+    103,
+    96,
+    106,
+    96
+   ],
+   "retrieval_hit": null,
+   "correct": true,
+   "made_up": false,
+   "page_hit": null
+  },
+  {
+   "answer": "The minimum attendance percentage a student must maintain is 40%. [3]",
+   "refused": false,
+   "pages": [
+    21
+   ],
+   "seconds": 2.55,
+   "prompt_tokens": 1209,
+   "id": 25,
+   "retrieved_pages": [
+    72,
+    21,
+    21,
+    72,
+    153
+   ],
+   "retrieval_hit": null,
+   "correct": false,
+   "made_up": true,
+   "page_hit": null
+  }
+ ]
+}

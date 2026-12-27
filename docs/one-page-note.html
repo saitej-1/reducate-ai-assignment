@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>One-page note</title><style>@page{size:A4;margin:15mm 17mm}body{font:9.7pt/1.36 -apple-system,Arial,sans-serif;color:#1b2430}h1{font-size:18pt;margin:0 0 2pt}h2{font-size:11.5pt;margin:9pt 0 2pt;color:#0c1f3a}p,ul{margin:0 0 3pt}ul{padding-left:15pt}table{border-collapse:collapse;width:100%;margin:2pt 0}td{border-bottom:1px solid #cdd5e0;padding:2.5pt 6pt 2.5pt 0;vertical-align:top}td:first-child{font-weight:600;width:27%}</style><body>
+<h1>One-page note</h1><p>Assignment 1, AI and Data Science Intern. 27 December 2026.</p>
+<h2>What was made</h2><p>An assistant that answers questions about a 157-page AICTE curriculum on a laptop, with no cloud. It shows the page it used and got 20 of 25 test questions right. Also a scored list of 25 private universities, and a three-minute pitch.</p>
+<h2>Tools used</h2><table>
+<tr><td>Runs the assistant</td><td>Ollama, IBM Granite 4 Micro (3.4 billion parameters), nomic-embed-text, Python, pypdf</td></tr>
+<tr><td>Sheets and video</td><td>openpyxl for the spreadsheets; ffmpeg, Google Chrome and the Mac's built-in voice for the rehearsal draft</td></tr>
+<tr><td>AI assistance</td><td>Claude (Opus 5.6, in Claude Code) wrote the first version of everything: the code, the 25 questions, the marking, the university research, the pitch and this note. Sai Tej chose the assignment, set the rules and approved the downloads.</td></tr></table>
+<h2>Time spent</h2><table><tr><td>Claude</td><td>About 50 minutes in two rounds, including about 5 minutes of downloads</td></tr>
+<tr><td>Sai Tej</td><td>[Fill in: hours spent checking, changing, learning and recording]</td></tr></table>
+<h2>What is honest to know</h2><ul>
+<li>The one change we tested took accuracy from 17 to 19 of 25. A later round reached 20 and cut made-up answers from 6 to 4. We had already seen the failures by then, so 20 is not a blind score.</li>
+<li>25 questions is a small test, on one document and one laptop (Apple M4, 16 GB). Windows was not tested.</li>
+<li>The brief asks candidates to write the 25 questions themselves. Claude wrote these, and Sai Tej chose to keep them. Claude also did the marking, which still needs a person's check.</li>
+<li>University scores use public pages only. NIRF's own site blocked automated reading, so its scores came from a secondary source, partly cross-checked.</li></ul>
+<h2>What I would build in week one</h2>
+<p><b>A campus rulebook assistant for the on-device labs Planto describes on its site.</b> Students ask about exams, attendance and credits. It runs on the lab machine and shows the page. The goal is to cut made-up answers, because one invented attendance rule could cost a student a semester.</p><table>
+<tr><td>Day 1</td><td>Load one real rulebook. Have staff write 50 questions, so the test is not ours.</td></tr>
+<tr><td>Day 2</td><td>Test a separate small checking model. Asking the same model to check itself blocked more good answers than bad ones.</td></tr>
+<tr><td>Day 3</td><td>Let code do sums and comparisons. This targets three of the five wrong answers.</td></tr>
+<tr><td>Day 4</td><td>Try it on the ₹40,000 to 50,000 class of laptop listed for the first-year lab. Measure speed and memory there.</td></tr>
+<tr><td>Day 5</td><td>Watch five students use it. Publish the new score beside the old one, right and wrong.</td></tr></table>
+<p><b>Success:</b> made-up answers fall from 16% to under 5%, without refusing more than one in ten questions it could have answered. These are targets, not results.</p>
+</body></html>

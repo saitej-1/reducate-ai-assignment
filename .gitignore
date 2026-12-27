@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.cache/
+BEFORE-YOU-SUBMIT.md
+docs/pitch-rehearsal-draft.mp4
+.DS_Store
+STUDY-GUIDE.md
